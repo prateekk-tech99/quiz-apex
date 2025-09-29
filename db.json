@@ -1,0 +1,17 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "topic": "HACCP",
+      "language": "English",
+      "question": "What does HACCP stand for?",
+      "options": [
+        "Hazard Analysis and Critical Control Points",
+        "High Accuracy Control Plan",
+        "Health and Cleanliness Control Program",
+        "Hazard and Contaminant Control Process"
+      ],
+      "answer": 0
+    }
+  ]
+}
